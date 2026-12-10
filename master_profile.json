@@ -1,0 +1,42 @@
+{
+  "name": "Chammireddy Umesh Chandra Reddy",
+  "location": "Ingolstadt, Germany",
+  "phone": "+49 15511064930",
+  "email": "umeshreddy149@gmail.com",
+  "linkedin": "linkedin.com/in/umesh-reddy-642301271",
+  "availability": "Up to 20 hrs/week during semester (40 hrs/week during semester breaks), immediate start",
+  "languages": "English (Fluent/C1), German (A2 - actively improving)",
+  "education": [
+    "M.Sc. Hydrogen Technology | Technische Hochschule Ingolstadt (THI) | 2026 - Present",
+    "B.Tech Mechanical Engineering | Sir Padampat Singhania University, India | CGPA 7.4/10"
+  ],
+  "experience": [
+    {
+      "role": "Maintenance Trainee Engineer",
+      "company": "VVR Organics Pvt Ltd., India",
+      "dates": "Dec 2024 - Nov 2025",
+      "bullets": [
+        "Executed preventive and breakdown maintenance on industrial pumps, compressors, agitators, and rotating machinery using Root Cause Analysis (RCA).",
+        "Maintained technical inspection logs, safety compliance documentation, and reliability reports to strict industrial standards."
+      ]
+    },
+    {
+      "role": "CAD Design & Product Development Intern (Online)",
+      "company": "CITD (MSME Tool Room), India",
+      "dates": "Jan 2025 - May 2025",
+      "bullets": [
+        "Created 3D CAD part models, assemblies, BOMs, and GD&T manufacturing drawings in SolidWorks and Creo.",
+        "Performed ANSYS FEA structural and stress simulations to validate and optimize component designs."
+      ]
+    },
+    {
+      "role": "Engineering Intern",
+      "company": "TSGENCO Hydropower House, India",
+      "dates": "Jun 2024 - Jul 2024",
+      "bullets": [
+        "Assisted in the mechanical overhaul of two 10 MW Francis turbines, improving operational efficiency by 5%."
+      ]
+    }
+  ],
+  "skills": "SolidWorks, Creo, AutoCAD, GD&T, ANSYS FEA, Python, MS Excel, Hydrogen Systems (LH2/NH3, PEMFC), Six Sigma Green Belt"
+}
