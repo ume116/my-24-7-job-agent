@@ -1,0 +1,30 @@
+name: 24/7 Autonomous Job Agent
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hunt-and-apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python job_agent.py
+      - name: Save tailored CVs & application tracker back to repo
+        run: |
+          git config user.name "Job Agent Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add applied_jobs.db applications_log.csv generated_cvs/
+          git commit -m "chore: update job tracker and tailored CVs" || exit 0
+          git push
